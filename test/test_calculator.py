@@ -1,6 +1,6 @@
 """Tests for calculator module."""
 import pytest
-from src.calculator import add, divide, multiply, subtract
+from src.calculator import add, divide, multiply, power, subtract
 
 
 def test_add_two_numbers():
@@ -22,3 +22,7 @@ def test_divide_two_numbers():
 def test_division_by_zero():
     with pytest.raises(ValueError, match="Division by zero"):
         divide(10, 0)
+
+
+def test_power():
+    assert power(2, 3) == 8
