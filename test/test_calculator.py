@@ -11,5 +11,6 @@ def test_divide_two_numbers():
   assert divide(10, 2) == 5
 def test_division_by_zero():
   with pytest.raises(ValueError, match="Division by zero"):
-  divide(10, 0)
-def test_power()
+    divide(10, 0)
+def test_power():
+  assert power(2, 3) == 8

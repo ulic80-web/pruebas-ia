@@ -6,8 +6,8 @@ def subtract(a: float, b: float) -> float:
 def multiply(a: float, b: float) -> float:
   return a * b
 def divide(a: float, b: float) -> float:
-if b == 0:
-  raise ValueError("Division by zero")
+  if b == 0:
+    raise ValueError("Division by zero")
   return a / b
 def power(a: float, b: float) -> float:
   return a ** b
